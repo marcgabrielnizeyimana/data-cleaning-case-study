@@ -1,0 +1,10 @@
+number_format,rows_n
+Plain integer,3401
+"Decimal comma 1500,00",534
+Plain with decimals,493
+MT prefix,305
+MZN suffix,295
+"European 1.500,00",74
+"Thousands comma 1,500.00",71
+missing,19
+other,18

@@ -1,0 +1,13 @@
+column_name,missing_rows,missing_pct
+email,120,2.3
+city,73,1.4
+payment_method,63,1.21
+discount,56,1.07
+phone,46,0.88
+quantity,22,0.42
+total,22,0.42
+customer_name,21,0.4
+product,20,0.38
+status,20,0.38
+unit_price,19,0.36
+order_date,11,0.21

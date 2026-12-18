@@ -1,0 +1,45 @@
+field,issue,action,cases
+phone,mixed phone format,standardised to +258XXXXXXXXX,3099
+order_date,mixed date format,converted to ISO,2492
+delivery_date,mixed date format,converted to ISO,1886
+customer_name,case / spacing variant,standardised to Title Case,1705
+discount,percent sign / fraction format,converted to whole percent,1487
+payment_method,spelling / case variant,mapped to canonical name,1437
+unit_price,currency symbols / mixed separators,parsed to number,1219
+status,spelling / language / case variant,mapped to canonical name,1106
+city,case / spacing variant,mapped to canonical name,812
+product,typo / case / spacing variant,mapped to catalogue name,761
+total,currency symbols / mixed separators,parsed to number,745
+category,case variant,standardised from catalogue,399
+email,upper-case variant,converted to lower case,280
+email,missing,filled from customer master,116
+delivery_date,"placeholder (N/A, -, null) for undelivered order",set to NULL,99
+total,does not equal qty x price x (1-disc),recomputed,97
+email,invalid,filled from customer master,94
+city,missing,filled from customer master,69
+phone,invalid,filled from customer master,65
+payment_method,missing,set to Unknown,61
+discount,missing,recovered from total,50
+delivery_date,before order date or >30 days later,set to NULL,48
+phone,missing,filled from customer master,45
+unit_price,zero or negative,taken from catalogue,44
+category,does not match catalogue,taken from catalogue,35
+order_date,impossible date,quarantined,34
+quantity,outlier,recovered from total / discount / price,29
+quantity,text value,converted to number,29
+unit_price,differs from catalogue (x10 slip),taken from catalogue,28
+quantity,zero or negative,recovered from total / discount / price,26
+quantity,missing,recovered from total / discount / price,20
+total,missing,recomputed,20
+customer_name,missing,filled from customer master,19
+product,missing,quarantined,19
+order_date,out of range,quarantined,18
+status,missing,set to Unknown,17
+discount,out of range,recovered from total,16
+unit_price,missing,taken from catalogue,16
+delivery_date,missing for delivered / returned order,left empty and flagged,13
+order_date,missing,quarantined,11
+discount,missing,quarantined,3
+quantity,missing,quarantined,2
+quantity,outlier,quarantined,2
+quantity,zero or negative,quarantined,2

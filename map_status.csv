@@ -1,0 +1,12 @@
+raw_key,status
+cancelado,Cancelled
+canceled,Cancelled
+cancelled,Cancelled
+delivered,Delivered
+devolvido,Returned
+entregue,Delivered
+enviado,Shipped
+pendente,Pending
+pending,Pending
+returned,Returned
+shipped,Shipped

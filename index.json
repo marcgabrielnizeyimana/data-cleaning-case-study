@@ -1,0 +1,217 @@
+{
+ "heads": [
+  "Executive summary",
+  "1. Study design, evidence base and reading guide",
+  "1.1 Purpose and structure",
+  "1.2 Dataset and files",
+  "1.3 Tools and method",
+  "1.4 How strong is the evidence for each cleaning area?",
+  "1.5 Reading guide",
+  "2. The dataset at a glance",
+  "3. Findings by cleaning area",
+  "(a) Duplicate records",
+  "(b) Missing values and placeholders",
+  "(c) Dates",
+  "(d) Numbers and currency",
+  "(e) Text and categorical standardisation",
+  "(f) Contact data: phone and e-mail",
+  "(g) Business-rule violations",
+  "(h) Recovery from related fields",
+  "(i) Quarantine",
+  "(j) Data-quality log and validation",
+  "4. Triangulation: pipeline log, injection log and answer key",
+  "5. Impact on business numbers",
+  "6. Integrated assessment by field",
+  "7. Recommendations and implications",
+  "8. Limitations, data reconciliation and next steps",
+  "Annex A: Baseline indicators (raw profile)",
+  "Annex B: Statistical and technical notes",
+  "Annex C: Pipeline steps",
+  "Annex D: Excel workbook map",
+  "Annex E: Reconciliation and data-quality notes"
+ ],
+ "tables": [
+  {
+   "n": 1,
+   "label": "Table 1",
+   "title": "Cleaning outcome at a glance"
+  },
+  {
+   "n": 2,
+   "label": "Table 2",
+   "title": "Files and tables in the study"
+  },
+  {
+   "n": 3,
+   "label": "Table 3",
+   "title": "Injected defect types and their volume"
+  },
+  {
+   "n": 4,
+   "label": "Table 4",
+   "title": "Evidence by cleaning area"
+  },
+  {
+   "n": 5,
+   "label": "Table 5",
+   "title": "Key indicators, raw export and clean table"
+  },
+  {
+   "n": 6,
+   "label": "Table 6",
+   "title": "Duplicates found and removed"
+  },
+  {
+   "n": 7,
+   "label": "Table 7",
+   "title": "Missing values per column, unique orders before and after cleaning"
+  },
+  {
+   "n": 8,
+   "label": "Table 8",
+   "title": "Date formats and defects"
+  },
+  {
+   "n": 9,
+   "label": "Table 9",
+   "title": "Unit price formats in the raw export"
+  },
+  {
+   "n": 10,
+   "label": "Table 10",
+   "title": "Distinct spellings before and after standardisation"
+  },
+  {
+   "n": 11,
+   "label": "Table 11",
+   "title": "Digits left in the phone column after stripping symbols (raw, 5,210 rows)"
+  },
+  {
+   "n": 12,
+   "label": "Table 12",
+   "title": "Quantity profile in the raw export"
+  },
+  {
+   "n": 13,
+   "label": "Table 13",
+   "title": "Validation rules and violations before and after cleaning"
+  },
+  {
+   "n": 14,
+   "label": "Table 14",
+   "title": "Values recovered or replaced from related fields"
+  },
+  {
+   "n": 15,
+   "label": "Table 15",
+   "title": "Quarantine reasons"
+  },
+  {
+   "n": 16,
+   "label": "Table 16",
+   "title": "Logged fixes by field"
+  },
+  {
+   "n": 17,
+   "label": "Table 17",
+   "title": "Error detection: injected defects against logged issues"
+  },
+  {
+   "n": 18,
+   "label": "Table 18",
+   "title": "Accuracy of the clean table against the answer key"
+  },
+  {
+   "n": 19,
+   "label": "Table 19",
+   "title": "Business numbers: raw file (naive query), clean table and truth"
+  },
+  {
+   "n": 20,
+   "label": "Table 20",
+   "title": "Revenue by city and category, clean table"
+  },
+  {
+   "n": 21,
+   "label": "Table 21",
+   "title": "Integrated assessment by field"
+  },
+  {
+   "n": 22,
+   "label": "Table 22",
+   "title": "Missing or placeholder cells per column, raw export"
+  },
+  {
+   "n": 23,
+   "label": "Table 23",
+   "title": "Payment method spellings, raw export (16 most frequent of 29)"
+  },
+  {
+   "n": 24,
+   "label": "Table 24",
+   "title": "Cleaning pipeline, step by step"
+  },
+  {
+   "n": 25,
+   "label": "Table 25",
+   "title": "Sheets of the Excel workbook"
+  },
+  {
+   "n": 26,
+   "label": "Table 26",
+   "title": "Reconciliation of row counts"
+  }
+ ],
+ "figures": [
+  {
+   "n": 1,
+   "label": "Figure 1",
+   "title": "Row counts at each stage of the cleaning pipeline"
+  },
+  {
+   "n": 2,
+   "label": "Figure 2",
+   "title": "Distinct spellings per column before and after standardisation"
+  },
+  {
+   "n": 3,
+   "label": "Figure 3",
+   "title": "Date and price formats found in the raw export"
+  },
+  {
+   "n": 4,
+   "label": "Figure 4",
+   "title": "Missing values per column, before and after"
+  },
+  {
+   "n": 5,
+   "label": "Figure 5",
+   "title": "The 14 most frequent issue types logged in dq_log"
+  },
+  {
+   "n": 6,
+   "label": "Figure 6",
+   "title": "Violations of the 14 validation rules before cleaning (all end at zero)"
+  },
+  {
+   "n": 7,
+   "label": "Figure 7",
+   "title": "Accuracy of the clean table against the answer key (axis starts at 95%)"
+  },
+  {
+   "n": 8,
+   "label": "Figure 8",
+   "title": "Business numbers as a percentage of the truth"
+  },
+  {
+   "n": 9,
+   "label": "Figure 9",
+   "title": "Revenue by city, clean table"
+  },
+  {
+   "n": 10,
+   "label": "Figure 10",
+   "title": "Revenue by month, clean table"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+column_name,distinct_before,distinct_after
+city,75,10
+product,124,20
+category,8,4
+payment_method,29,5
+status,22,6
+order_date (formats),3,1
+unit_price (formats),7,1

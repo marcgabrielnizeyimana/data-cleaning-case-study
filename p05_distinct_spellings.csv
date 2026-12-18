@@ -1,0 +1,6 @@
+column_name,distinct_raw_values,expected_values
+city,77,10
+product,124,20
+category,8,3
+payment_method,29,4
+status,22,5

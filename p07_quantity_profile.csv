@@ -1,0 +1,6 @@
+quantity_class,rows_n
+plausible 1-20,5098
+zero or negative,32
+outlier (>=21),32
+"text (""2 units"", ""two"")",30
+missing,18

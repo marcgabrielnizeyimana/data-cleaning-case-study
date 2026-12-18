@@ -1,0 +1,8 @@
+metric,raw_naive,clean_table,ground_truth
+Orders counted,5210,4904,5000
+Distinct cities (should be 10),77,10,10
+Distinct products (should be 20),124,20,20
+"Total revenue, MZN (SUM of total)",7416346.0,7935856.0,8087879.0
+Delivered orders (status = Delivered),2840,3435,3513
+Orders paid by Mobile Money,1272,1671,1715
+Orders placed in March 2025 (date text starts 2025-03),233,445,456

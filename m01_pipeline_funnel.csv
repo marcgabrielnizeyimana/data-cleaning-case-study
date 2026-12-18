@@ -1,0 +1,5 @@
+step,stage,rows_n
+1,Rows in raw export,5210
+2,After removing duplicate order_ids,5000
+3,Quarantined (cannot be repaired safely),96
+4,Clean orders delivered to analysis,4904

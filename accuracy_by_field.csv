@@ -1,0 +1,15 @@
+field,rows_compared,correct,accuracy_pct
+order_date,4904,4904,100.0
+customer_name,4904,4904,100.0
+phone,4904,4904,100.0
+email,4904,4904,100.0
+city,4904,4904,100.0
+product,4904,4904,100.0
+category,4904,4904,100.0
+quantity,4904,4904,100.0
+unit_price,4904,4904,100.0
+discount,4904,4904,100.0
+total,4904,4904,100.0
+payment_method,4904,4845,98.8
+status,4904,4887,99.65
+delivery_date,4904,4856,99.02

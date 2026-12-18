@@ -1,0 +1,13 @@
+column_name,rows_before,missing_before,rows_after,missing_after
+order_date,5000,11,4904,0
+customer_name,5000,19,4904,0
+phone,5000,45,4904,0
+email,5000,116,4904,0
+city,5000,69,4904,0
+product,5000,19,4904,0
+quantity,5000,22,4904,0
+unit_price,5000,16,4904,0
+discount,5000,53,4904,0
+total,5000,22,4904,0
+payment_method,5000,61,4904,59
+status,5000,17,4904,17
