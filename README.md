@@ -1,6 +1,6 @@
 <div align="center">
 
-![Data Cleaning Case Study](charts/banner.png)
+![Data Cleaning Case Study](banner.png)
 
 # 🧹 Data Cleaning Case Study: Online Orders in Mozambique
 
@@ -26,7 +26,7 @@ A fictional online shop in Mozambique exports its orders as one CSV. The file ha
 
 **Goal:** turn it into a clean, validated table, and *prove* the cleaning worked.
 
-![Before and after](charts/cover_before_after.png)
+![Before and after](cover_before_after.png)
 
 **Tools:** SQL (SQLite) · Python (data generation and runner only) · Excel (formulas, charts) · matplotlib
 **Author:** Marc Gabriel Nizeyimana · [LinkedIn](https://www.linkedin.com/in/marcgabrielnizeyimana) · [GitHub](https://github.com/marcgabrielnizeyimana)
@@ -58,7 +58,7 @@ A fictional online shop in Mozambique exports its orders as one CSV. The file ha
 | Accuracy | **99.8% of cells** equal the answer key; 11 of 14 fields are 100% correct |
 | Business impact | A naive query on the raw file reports **51% of March orders**; the clean table gives **98%** |
 
-![Pipeline](charts/01_pipeline_funnel.png)
+![Pipeline](01_pipeline_funnel.png)
 
 ---
 
@@ -83,7 +83,7 @@ A fictional online shop in Mozambique exports its orders as one CSV. The file ha
 | Delivery before order | delivery date earlier than order date | 33 |
 | Category contradicts product | a phone charger filed under "Office" | 35 |
 
-![Issues](charts/04_issues_by_type.png)
+![Issues](04_issues_by_type.png)
 
 ---
 
@@ -91,7 +91,7 @@ A fictional online shop in Mozambique exports its orders as one CSV. The file ha
 
 `sql/02_clean_pipeline.sql` builds one table per step, so every change can be traced.
 
-![Pipeline diagram](charts/11_pipeline_diagram.png)
+![Pipeline diagram](11_pipeline_diagram.png)
 
 | Step | What it does | SQL techniques |
 |---|---|---|
@@ -121,14 +121,14 @@ A fictional online shop in Mozambique exports its orders as one CSV. The file ha
 | Payment method and status in standard lists | unknown spelling or missing | Map, else `Unknown` |
 | `order_id` unique | duplicates | Remove (logged) |
 
-![Validation](charts/05_validation_rules.png)
+![Validation](05_validation_rules.png)
 
 ---
 
 ## 📊 Before and after
 
-![Missing values](charts/02_missing_values_before_after.png)
-![Spellings](charts/03_distinct_spellings.png)
+![Missing values](02_missing_values_before_after.png)
+![Spellings](03_distinct_spellings.png)
 
 ### Why it matters: the same business questions, answered on raw vs clean data
 
@@ -142,10 +142,10 @@ A fictional online shop in Mozambique exports its orders as one CSV. The file ha
 | Mobile Money orders | 1,272 | **1,671** | 1,715 |
 | Orders in March 2025 | 233 | **445** | 456 |
 
-![Impact](charts/06_impact_on_business_numbers.png)
+![Impact](06_impact_on_business_numbers.png)
 
-![Revenue by city](charts/09_revenue_by_city.png)
-![Monthly revenue](charts/10_monthly_revenue.png)
+![Revenue by city](09_revenue_by_city.png)
+![Monthly revenue](10_monthly_revenue.png)
 
 The clean table is about 2% below the truth only because the 96 quarantined orders are excluded. That is a deliberate choice: a missing order is better than a wrong one.
 
@@ -155,7 +155,7 @@ The clean table is about 2% below the truth only because the 96 quarantined orde
 
 ### Accuracy against the answer key
 
-![Accuracy](charts/07_accuracy_vs_truth.png)
+![Accuracy](07_accuracy_vs_truth.png)
 
 The lowest fields are `payment_method` (98.8%), `delivery_date` (99.0%) and `status` (99.65%): when the raw value is missing there is no other field to recover it from, so the pipeline writes `Unknown` or leaves it empty. I preferred an honest gap to an invented value.
 
